@@ -1131,3 +1131,6 @@ PID    | Product name
 0x8462 | Crawlspace Robotics - CSR-500W
 0x8463 | NovaSi Agent Inc - NovaDive
 0x8464 | Maui Systems Ltd - BLE Power Monitor
+0x8465 | Redt Inc. - MAGIC Series
+0x8466 | Redt Inc. - TURBO Series
+0x8467 | Redt Inc. - MIRACLE Series
