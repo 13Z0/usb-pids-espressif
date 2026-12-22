@@ -1129,3 +1129,4 @@ PID    | Product name
 0x8460 | ACME Quiz Products - MatchMaker AP
 0x8461 | Afgbacha - USB Keyboard
 0x8462 | Crawlspace Robotics - CSR-500W
+0x8463 | NovaSi Agent Inc - NovaDive
