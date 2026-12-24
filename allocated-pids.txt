@@ -1134,3 +1134,6 @@ PID    | Product name
 0x8465 | Redt Inc. - MAGIC Series
 0x8466 | Redt Inc. - TURBO Series
 0x8467 | Redt Inc. - MIRACLE Series
+0x8468 | AXORA - 3D Controller
+0x8469 | AXORA - Pro 3D Controller
+0x846A | AXORA - Air USB Receiver
