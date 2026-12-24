@@ -1137,3 +1137,4 @@ PID    | Product name
 0x8468 | AXORA - 3D Controller
 0x8469 | AXORA - Pro 3D Controller
 0x846A | AXORA - Air USB Receiver
+0x846B | Zero Gravity Technology - AIBoardPilot
